@@ -1,0 +1,10 @@
+# Corporate navy theme. Change primaryColor to restyle buttons, tabs and focus rings.
+[theme]
+base = "light"
+primaryColor = "#1F3A68"
+backgroundColor = "#F4F6FA"
+secondaryBackgroundColor = "#E8EDF6"
+textColor = "#14213D"
+
+[browser]
+gatherUsageStats = false
